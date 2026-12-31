@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dados da Violência em Santa Catarina | João Pedro Corrêa Pereira</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">João Pedro Corrêa Pereira</a>
+    <nav>
+      <a href="../index.html#projetos">Projetos</a>
+      <a href="../index.html#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="case-hero">
+    <div class="wrap">
+      <p class="kicker">Dados Públicos · Painel no ar</p>
+      <h1>Dados da Violência em Santa Catarina</h1>
+      <dl class="facts"><div><dt>Período</dt><dd>2015 a 2026</dd></div><div><dt>Dados</dt><dd>Públicos</dd></div><div><dt>Recorte</dt><dd>Santa Catarina, por município</dd></div><div><dt>Ferramentas</dt><dd>Python, JavaScript, AWS</dd></div></dl>
+      <p class="acts"><a class="ext cta" href="https://pedrocorrea12.github.io/painel-feminicidio/" target="_blank" rel="noopener">Abrir o painel</a><a class="ext" href="https://github.com/pedrocorrea12/painel-feminicidio" target="_blank" rel="noopener">Ver o código</a></p>
+    </div>
+  </section>
+
+  <div class="wrap case-body">
+<figure class="shot"><img src="../img/violencia-mapa.png" alt="Tela do painel com mapa de Santa Catarina e ranking de municípios por taxa de mortes por agressão" loading="lazy"><figcaption>Mapa e ranking por município</figcaption></figure>
+    <div class="row"><h2>Problema</h2><div><p>Os dados de violência ficam espalhados em sistemas diferentes, e cada um mede uma coisa: a saúde registra notificações e mortes, a polícia registra ocorrências. Somar tudo leva a conclusões erradas.</p><p>O desafio foi reunir essas fontes em um só lugar, por município, sem misturar o que não é equivalente.</p></div></div>
+    <div class="row"><h2>Dados</h2><div><ul><li><strong>Saúde:</strong> notificações de violência (SINAN) e mortes por agressão e suicídio (SIM).</li><li><strong>Segurança:</strong> homicídios, tentativas, estupros, feminicídios e desaparecimentos (Sinesp).</li><li><strong>População e emprego:</strong> IBGE, Censo 2022 e RAIS.</li></ul></div></div>
+    <div class="row"><h2>Solução</h2><div><p>Um pipeline em Python guarda os arquivos originais, padroniza os dados e gera os indicadores que o painel consome.</p><ul><li><strong>Painel web</strong> em HTML, CSS e JavaScript, com filtros por município, indicador e sexo.</li><li><strong>Testes automatizados</strong> no GitHub Actions a cada mudança no código.</li><li><strong>AWS (S3) com Terraform</strong> para guardar os dados finais, com orçamento, etiquetas de recursos e regras de retenção para controlar custos.</li></ul></div></div>
+<figure class="shot"><img src="../img/violencia-panorama.png" alt="Tela inicial do painel com os principais indicadores de violência do estado" loading="lazy"><figcaption>Panorama do estado</figcaption></figure>
+    <div class="row"><h2>Resultado</h2><div><p>Um painel público em que qualquer pessoa consulta seu município, compara Santa Catarina com outros estados e vê diferenças por sexo, idade e raça ou cor, além de uma seção sobre violência contra a mulher.</p><p>Dados preliminares aparecem sinalizados, e cidades com poucos registros ficam fora dos rankings, para não gerar leitura enganosa.</p>
+      <a class="back" href="../index.html#projetos">← Voltar aos projetos</a></div></div>
+  </div>
+</main>
+</body>
+</html>

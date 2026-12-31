@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Complexidade econômica em Santa Catarina | João Pedro Corrêa Pereira</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">João Pedro Corrêa Pereira</a>
+    <nav>
+      <a href="../index.html#projetos">Projetos</a>
+      <a href="../index.html#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="case-hero">
+    <div class="wrap">
+      <p class="kicker">Inteligência de Mercado · Extração de dados</p>
+      <h1>Complexidade econômica em Santa Catarina</h1>
+      <dl class="facts"><div><dt>Fonte</dt><dd>DataViva</dd></div><div><dt>Dados</dt><dd>Públicos</dd></div><div><dt>Recorte</dt><dd>Santa Catarina</dd></div><div><dt>Ferramentas</dt><dd>Python, DuckDB</dd></div></dl>
+      
+    </div>
+  </section>
+
+  <div class="wrap case-body">
+    <div class="row"><h2>Problema</h2><div><p>O portal carrega o arquivo inteiro, de cerca de 2 GB, no navegador antes de filtrar. O download travava e não terminava.</p></div></div>
+    <div class="row"><h2>Solução</h2><div><p>Leitura do arquivo direto na origem com DuckDB, aplicando o filtro durante a leitura. Só as linhas de Santa Catarina chegam ao computador.</p></div></div>
+    <div class="row"><h2>Resultado</h2><div><p class="big-num">2 GB <i>→</i> 3,4 MB</p><p>O que travava passou a rodar em menos de 30 segundos, com um arquivo leve e pronto para o Power BI.</p>
+      <a class="back" href="../index.html#projetos">← Voltar aos projetos</a></div></div>
+  </div>
+</main>
+</body>
+</html>

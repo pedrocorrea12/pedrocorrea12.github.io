@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orçamento e dívida de municípios catarinenses | João Pedro Corrêa Pereira</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">João Pedro Corrêa Pereira</a>
+    <nav>
+      <a href="../index.html#projetos">Projetos</a>
+      <a href="../index.html#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="case-hero">
+    <div class="wrap">
+      <p class="kicker">Dados Públicos · Painel em Power BI</p>
+      <h1>Orçamento e dívida de municípios catarinenses</h1>
+      <dl class="facts"><div><dt>Período</dt><dd>2015 a 2025</dd></div><div><dt>Dados</dt><dd>Públicos</dd></div><div><dt>Fonte</dt><dd>Tesouro Nacional (SICONFI)</dd></div><div><dt>Ferramentas</dt><dd>Python, Power BI, Fabric</dd></div></dl>
+      
+    </div>
+  </section>
+
+  <div class="wrap case-body">
+<figure class="shot"><img src="../img/siconfi-educacao.svg" alt="Barras de gasto em educação por habitante em seis municípios" loading="lazy"><figcaption>Gasto em educação por habitante em 2024, em R$ de 2023</figcaption></figure>
+    <div class="row"><h2>Problema</h2><div><p>As contas das prefeituras são públicas, mas vêm em relatórios técnicos, difíceis de comparar entre cidades e anos. Quem gasta mais por habitante? A dívida está sob controle?</p></div></div>
+    <div class="row"><h2>Dados</h2><div><p>Relatórios de execução orçamentária e de gestão fiscal de Florianópolis, Joinville, Blumenau, Itajaí, Balneário Camboriú e Navegantes, extraídos pela API do Tesouro Nacional.</p></div></div>
+    <div class="row"><h2>Solução</h2><div><p>Pipeline em Python que extrai, padroniza e organiza os dados em tabelas prontas para o Power BI. Os valores são corrigidos pela inflação, e as somas são conferidas automaticamente com os totais publicados.</p><p>A primeira versão foi construída no Microsoft Fabric, com notebooks em PySpark.</p></div></div>
+    <div class="row"><h2>Resultado</h2><div><p>Em 2024, Balneário Camboriú e Navegantes tiveram o maior gasto em educação por habitante entre as seis cidades, e Florianópolis, o menor. Nenhuma delas chegou perto do limite legal de endividamento no período.</p><p>É um retrato dos gastos, e não uma conclusão sobre qualidade do ensino. O próximo passo é cruzar com indicadores educacionais.</p>
+      <a class="back" href="../index.html#projetos">← Voltar aos projetos</a></div></div>
+  </div>
+</main>
+</body>
+</html>
