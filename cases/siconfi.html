@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Orçamento e dívida de municípios catarinenses | João Pedro Corrêa Pereira</title>
+  <title>Finanças municipais em Santa Catarina | João Pedro Corrêa Pereira</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -22,18 +22,21 @@
   <section class="case-hero">
     <div class="wrap">
       <p class="kicker">Dados Públicos · Painel em Power BI</p>
-      <h1>Orçamento e dívida de municípios catarinenses</h1>
-      <dl class="facts"><div><dt>Período</dt><dd>2015 a 2025</dd></div><div><dt>Dados</dt><dd>Públicos</dd></div><div><dt>Fonte</dt><dd>Tesouro Nacional (SICONFI)</dd></div><div><dt>Ferramentas</dt><dd>Python, Power BI, Fabric</dd></div></dl>
+      <h1>Finanças municipais em Santa Catarina</h1>
+      <dl class="facts"><div><dt>Período</dt><dd>2015 a 2025</dd></div><div><dt>Dados</dt><dd>Públicos</dd></div><div><dt>Fonte</dt><dd>Tesouro Nacional (SICONFI)</dd></div><div><dt>Ferramentas</dt><dd>Python, Power BI, DAX</dd></div></dl>
       
     </div>
   </section>
 
   <div class="wrap case-body">
-<figure class="shot"><img src="../img/siconfi-educacao.svg" alt="Barras de gasto em educação por habitante em seis municípios" loading="lazy"><figcaption>Gasto em educação por habitante em 2024, em R$ de 2023</figcaption></figure>
-    <div class="row"><h2>Problema</h2><div><p>As contas das prefeituras são públicas, mas vêm em relatórios técnicos, difíceis de comparar entre cidades e anos. Quem gasta mais por habitante? A dívida está sob controle?</p></div></div>
+<figure class="shot"><img src="../img/siconfi-visao-geral.png" alt="Página inicial do painel com receita, despesa, dívida e aplicação mínima em educação e saúde de Florianópolis em 2025" loading="lazy"><figcaption>Visão geral de Florianópolis em 2025</figcaption></figure>
+    <div class="row"><h2>Problema</h2><div><p>As contas das prefeituras são públicas, mas vêm em relatórios técnicos, difíceis de comparar entre cidades e anos. Quanto a cidade arrecada? O orçamento está sendo executado? A dívida está sob controle?</p></div></div>
     <div class="row"><h2>Dados</h2><div><p>Relatórios de execução orçamentária e de gestão fiscal de Florianópolis, Joinville, Blumenau, Itajaí, Balneário Camboriú e Navegantes, extraídos pela API do Tesouro Nacional.</p></div></div>
-    <div class="row"><h2>Solução</h2><div><p>Pipeline em Python que extrai, padroniza e organiza os dados em tabelas prontas para o Power BI. Os valores são corrigidos pela inflação, e as somas são conferidas automaticamente com os totais publicados.</p><p>A primeira versão foi construída no Microsoft Fabric, com notebooks em PySpark.</p></div></div>
-    <div class="row"><h2>Resultado</h2><div><p>Em 2024, Balneário Camboriú e Navegantes tiveram o maior gasto em educação por habitante entre as seis cidades, e Florianópolis, o menor. Nenhuma delas chegou perto do limite legal de endividamento no período.</p><p>É um retrato dos gastos, e não uma conclusão sobre qualidade do ensino. O próximo passo é cruzar com indicadores educacionais.</p>
+    <div class="row"><h2>Solução</h2><div><p>Pipeline em Python que extrai, padroniza e organiza os dados em tabelas prontas para o Power BI. Testes automatizados refazem as contas e comparam com os totais publicados.</p><p>O painel tem modelagem dimensional e medidas em DAX, com páginas de receita, execução do orçamento, riscos fiscais e comparação entre as cidades. Quando a prefeitura não publicou um dado, o painel avisa em vez de mostrar zero.</p></div></div>
+<figure class="shot"><img src="../img/siconfi-riscos.png" alt="Página de riscos fiscais com a evolução da dívida, restos a pagar e itens de atenção" loading="lazy"><figcaption>Riscos fiscais: evolução da dívida em relação à receita</figcaption></figure>
+    <div class="row"><h2>Resultado</h2><div><p>A dívida líquida de Florianópolis caiu de 67,7% da receita corrente líquida em 2017 para 17,4% em 2025. Nenhuma das seis cidades chegou perto do limite legal de 120% no período.</p></div></div>
+<figure class="shot"><img src="../img/siconfi-comparacao.png" alt="Quadro comparativo das seis cidades com receita por habitante, execução do orçamento, dívida e restos a pagar" loading="lazy"><figcaption>Comparação entre as seis cidades em 2025</figcaption></figure>
+    <div class="row"><h2>Limites</h2><div><p>Os valores do painel são nominais, sem descontar a inflação, e as seis cidades não representam todo o estado. A comparação ajuda a levantar perguntas, e não a dizer qual prefeitura é melhor.</p>
       <a class="back" href="../index.html#projetos">← Voltar aos projetos</a></div></div>
   </div>
 </main>
